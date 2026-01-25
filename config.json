@@ -1,0 +1,7 @@
+{
+    "ip": "127.0.0.1",
+    "port": 65525,
+    "timeout": 5,
+    "data_file": "data/accounts.json",
+    "log_file": "logs/bank.log"
+}
